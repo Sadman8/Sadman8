@@ -9,7 +9,7 @@
 
 <!-- ===== STREAK (days pushed) — at the top ===== -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Sadman8&theme=tokyonight&hide_border=true&background=0d1117&ring=A855F7&fire=22D3EE&currStreakLabel=A855F7" width="80%"/>
+  <img src="https://streak-stats.demolab.com/?user=Sadman8&theme=tokyonight&hide_border=true&background=0d1117&ring=A855F7&fire=22D3EE&currStreakLabel=A855F7" width="80%" alt="GitHub streak"/>
 </p>
 
 <!-- ===== ABOUT + 3D AVATAR ===== -->
@@ -44,8 +44,8 @@ I'm a **Software Engineering student at Daffodil International University, Bangl
 <!-- ===== STATS ===== -->
 <h2 align="center">📊 Stats</h2>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sadman8&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A855F7&icon_color=22D3EE" height="170"/>
-  <img src="https://leetcard.jacoblin.cool/Shadman_Shahib?theme=dark&font=Fira%20Code&ext=heatmap" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Sadman8&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A855F7&icon_color=22D3EE" height="170" alt="GitHub stats"/>
+  <img src="https://leetcard.jacoblin.cool/Shadman_Shahib?theme=dark&font=Fira%20Code&ext=heatmap" height="170" alt="LeetCode stats"/>
 </p>
 
 <p align="center">
