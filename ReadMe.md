@@ -12,7 +12,7 @@
   <img src="https://streak-stats.demolab.com/?user=Sadman8&theme=tokyonight&hide_border=true&background=0d1117&ring=A855F7&fire=22D3EE&currStreakLabel=A855F7" width="80%" alt="GitHub streak"/>
 </p>
 
-<!-- ===== ABOUT + 3D AVATAR ===== -->
+<!-- ===== ABOUT + CARTOON AVATAR ===== -->
 <table align="center" border="0">
 <tr>
 <td width="58%" valign="middle">
@@ -30,7 +30,7 @@ I'm a **Software Engineering student at Daffodil International University, Bangl
 
 </td>
 <td width="42%" align="center" valign="middle">
-  <img src="./assets/avatar-3d.svg" width="300" alt="3D avatar"/>
+  <img src="./assets/coder-cartoon.svg" width="340" alt="Cartoon of Shadman coding at night"/>
 </td>
 </tr>
 </table>

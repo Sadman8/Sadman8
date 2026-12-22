@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Cartoon of Shadman coding at night in a bomber jacket with a laptop, coffee and a sleeping cat">
+  <style>
+    .o{stroke:#1a1030;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+    .t{stroke-width:3.5}
+    .m{font-family:'Fira Code',Consolas,Menlo,monospace;font-weight:700}
+    .bob{animation:bob 2.4s ease-in-out infinite}
+    .blink{animation:blink 4.5s infinite;transform-origin:240px 213px}
+    .tw{animation:tw 2.6s ease-in-out infinite}
+    .d1{animation-delay:-.9s}.d2{animation-delay:-1.7s}
+    .steam{animation:steam 3s ease-in-out infinite}
+    .note{animation:note 4s ease-in-out infinite}
+    .cat{animation:cat 3.2s ease-in-out infinite;transform-origin:404px 392px}
+    .lh{animation:tap .5s ease-in-out infinite alternate}
+    .rh{animation:tap .5s ease-in-out -.5s infinite alternate}
+    .cur{animation:cur 1s steps(1) infinite}
+    @keyframes bob{50%{transform:translateY(4px)}}
+    @keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+    @keyframes tw{50%{opacity:.3}}
+    @keyframes steam{50%{transform:translateY(-6px);opacity:.45}}
+    @keyframes note{50%{transform:translateY(-10px) rotate(4deg)}}
+    @keyframes cat{50%{transform:scaleY(1.05)}}
+    @keyframes tap{to{transform:translateY(-4px)}}
+    @keyframes cur{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#241a5e"/><stop offset=".6" stop-color="#7c3aed"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx="5" cy="5" r="2.2" fill="#a855f7" opacity=".4"/></pattern>
+    <pattern id="shade" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx="3.5" cy="3.5" r="1.7" fill="#1a1030" opacity=".32"/></pattern>
+    <clipPath id="card"><rect x="8" y="8" width="464" height="464" rx="38"/></clipPath>
+    <clipPath id="win"><rect x="52" y="62" width="376" height="260" rx="16"/></clipPath>
+    <path id="face" d="M178 168C176 206 178 232 188 254C198 276 220 296 240 296S282 276 292 254C302 232 304 206 302 168C296 116 184 116 178 168Z"/>
+    <path id="hair" d="M177 204C172 190 164 182 160 168L148 172C154 162 150 154 151 142C152 126 158 116 168 110L160 100C176 100 184 82 206 77C214 74 222 75 228 77L230 66C240 72 254 66 268 70C284 74 296 82 302 92L316 90C312 98 324 106 326 120C328 128 326 134 325 138L336 146C326 150 326 164 320 174L326 184C314 184 310 194 304 204C304 188 302 174 294 162C286 156 280 148 278 138C256 152 224 150 206 154C190 160 180 178 177 204Z"/>
+    <clipPath id="fc"><use href="#face"/></clipPath>
+    <path id="body" d="M112 410C112 346 154 314 200 306H280C326 314 368 346 368 410Z"/>
+    <path id="spark" d="M0-12Q2-2 12 0Q2 2 0 12Q-2 2-12 0Q-2-2 0-12Z"/>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="480" height="480" fill="#2e2064"/>
+    <rect width="480" height="480" fill="url(#dots)"/>
+
+    <!-- window -->
+    <g clip-path="url(#win)">
+      <rect x="52" y="62" width="376" height="260" fill="url(#sky)"/>
+      <circle cx="112" cy="128" r="29" fill="#fef3c7"/><circle cx="103" cy="121" r="6" fill="#fcd98a"/><circle cx="121" cy="137" r="4" fill="#fcd98a"/>
+      <g fill="#fff"><use href="#spark" class="tw" x="78" y="92"/><circle class="tw d1" cx="78" cy="182" r="3"/><circle class="tw d2" cx="292" cy="88" r="3"/><circle class="tw" cx="400" cy="172" r="3"/><circle class="tw d1" cx="152" cy="150" r="2"/></g>
+      <path fill="#2a1a63" d="M52 322V232H84V210H112V248H134V222H168V322ZM312 322V238H338V206H370V226H392V198H416V240H428V322Z"/>
+      <path fill="#fde047" d="M62 244h8v8h-8zM92 222h8v8h-8zM92 244h8v8h-8zM118 260h8v8h-8zM346 218h8v8h-8zM346 240h8v8h-8zM400 212h8v8h-8zM400 236h8v8h-8zM376 246h8v8h-8zM62 268h8v8h-8z"/>
+    </g>
+    <rect x="52" y="62" width="376" height="260" rx="16" fill="none" stroke="#1a1030" stroke-width="16"/>
+    <rect x="52" y="62" width="376" height="260" rx="16" fill="none" stroke="#c4a7ff" stroke-width="7"/>
+
+    <!-- fairy lights -->
+    <path d="M0 24Q80 62 160 30T320 30T480 24" fill="none" stroke="#1a1030" stroke-width="4"/>
+    <g class="o t"><circle class="tw" cx="42" cy="45" r="8" fill="#fde047"/><circle class="tw d1" cx="106" cy="49" r="8" fill="#f472b6"/><circle class="tw d2" cx="176" cy="29" r="8" fill="#22d3ee"/><circle class="tw" cx="246" cy="21" r="8" fill="#4ade80"/><circle class="tw d1" cx="322" cy="34" r="8" fill="#fde047"/><circle class="tw d2" cx="396" cy="44" r="8" fill="#f472b6"/><circle class="tw" cx="446" cy="34" r="8" fill="#22d3ee"/></g>
+
+    <!-- character -->
+    <use href="#body" fill="none" stroke="#fff" stroke-width="15"/>
+    <use href="#body" class="o" fill="#27314f"/>
+    <path d="M318 322C346 338 366 364 366 408H318C326 376 326 348 318 322Z" fill="url(#shade)"/>
+    <path d="M134 362Q144 334 164 322" fill="none" stroke="#6b7fc0" stroke-width="7" stroke-linecap="round"/>
+    <g class="bob">
+      <g fill="none" stroke="#fff" stroke-width="15" stroke-linejoin="round"><use href="#face"/><use href="#hair"/><ellipse cx="174" cy="216" rx="11" ry="18"/><ellipse cx="306" cy="216" rx="11" ry="18"/></g>
+      <path class="o" d="M208 262V318Q240 340 272 318V262Z" fill="#b97a52"/>
+      <g class="o"><ellipse cx="174" cy="216" rx="11" ry="18" fill="#cf9468"/><ellipse cx="306" cy="216" rx="11" ry="18" fill="#cf9468"/></g>
+      <path d="M171 210q5 5 1 13M309 210q-5 5-1 13" fill="none" stroke="#8a5535" stroke-width="3" stroke-linecap="round"/>
+      <use href="#face" fill="#dba077"/>
+      <g clip-path="url(#fc)">
+        <path d="M284 130Q300 230 252 300H320V130Z" fill="url(#shade)"/>
+        <!-- beard -->
+        <path d="M170 226C182 254 196 266 212 268Q222 278 240 278T268 268C284 266 298 254 310 226V310H170Z" fill="#2a1a22" opacity=".38"/>
+        <path d="M204 276Q222 284 240 282T276 276L268 310H212Z" fill="#2a1a22" opacity=".55"/>
+      </g>
+      <use href="#face" class="o" fill="none"/>
+      <!-- brows -->
+      <path d="M188 192Q206 181 229 188L228 196Q206 192 190 199ZM292 192Q274 181 251 188L252 196Q274 192 290 199Z" fill="#1f1826" stroke="#1f1826" stroke-width="4" stroke-linejoin="round"/>
+      <!-- eyes -->
+      <g class="blink">
+        <path d="M194 213Q209 202 226 213Q210 223 194 213ZM254 213Q271 202 286 213Q270 223 254 213Z" fill="#fff"/>
+        <circle cx="211" cy="212" r="6.5" fill="#2b1710"/><circle cx="269" cy="212" r="6.5" fill="#2b1710"/>
+        <circle cx="213.500" cy="209.500" r="2.200" fill="#fff"/><circle cx="271.500" cy="209.500" r="2.200" fill="#fff"/>
+        <path d="M191 213Q208 200 228 212M252 212Q272 200 289 213" fill="none" stroke="#1a1030" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- nose, moustache, smile -->
+      <path d="M236 212Q233 226 228 233Q227 241 235 240Q240 244 246 240Q253 240 251 233" fill="none" stroke="#8a5535" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M210 255Q224 247 240 249Q256 247 270 255Q254 252 240 253Q226 252 210 255Z" fill="#2a1a22" stroke="#2a1a22" stroke-width="2" stroke-linejoin="round" opacity=".72"/>
+      <path d="M212 259Q240 277 270 256" fill="none" class="o t"/><path d="M273 250q5 5 1 11" fill="none" stroke="#8a5535" stroke-width="3" stroke-linecap="round"/>
+      <path d="M232 276Q241 279 250 275" fill="none" stroke="#8a4a3c" stroke-width="3" stroke-linecap="round"/>
+      <!-- hair -->
+      <use href="#hair" class="o" fill="#1f1826"/>
+      <g fill="none" stroke-linecap="round"><path d="M182 142Q196 106 248 94M206 134Q230 110 276 108M286 138Q304 134 308 158" stroke="#5b4a78" stroke-width="5"/><path d="M174 126Q188 98 220 86M262 88Q292 92 304 116" stroke="#8b78b8" stroke-width="4"/></g>
+    </g>
+    <!-- ribbed collar -->
+    <path class="o" d="M198 296Q206 330 240 336Q274 330 282 296L298 308Q290 350 240 356Q190 350 182 308Z" fill="#3d4a78"/>
+    <path d="M194 312l-7 6M202 325l-7 9M215 335l-5 11M230 341l-2 11M250 341l2 11M265 335l5 11M278 325l7 9M286 312l7 6" stroke="#1a1030" stroke-width="3" stroke-linecap="round"/>
+    <!-- headphones round the neck -->
+    <g class="o"><rect x="154" y="296" width="30" height="50" rx="14" transform="rotate(14 169 321)" fill="#f472b6"/><rect x="296" y="296" width="30" height="50" rx="14" transform="rotate(-14 311 321)" fill="#f472b6"/></g>
+    <path d="M166 310l-4 16M308 310l4 16" stroke="#fbcfe8" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- desk -->
+    <rect class="o" x="-10" y="392" width="500" height="100" fill="#c2723f"/>
+    <rect x="-10" y="395" width="500" height="11" fill="#e89a5f"/>
+    <rect x="-10" y="440" width="500" height="50" fill="url(#shade)"/>
+
+    <!-- laptop -->
+    <path class="o" d="M166 344H314Q323 344 324 353L330 394H150L156 353Q157 344 166 344Z" fill="#d8d4f5"/>
+    <path d="M173 353H232L214 386H163L167 358Q168 353 173 353Z" fill="#fff" opacity=".45"/>
+    <text class="m" x="240" y="378" text-anchor="middle" font-size="26" fill="#7c3aed">&lt;/&gt;</text>
+    <rect class="o" x="130" y="390" width="220" height="13" rx="6" fill="#a7a1d6"/>
+    <ellipse class="o lh" cx="140" cy="384" rx="19" ry="14" fill="#e3a97c"/><ellipse class="o rh" cx="340" cy="384" rx="19" ry="14" fill="#e3a97c"/>
+
+    <!-- coffee -->
+    <path class="steam" d="M66 334q-8-10 0-19t0-19M86 334q-8-10 0-19t0-19" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+    <path class="o" d="M50 358H34Q24 358 24 369T36 382H52" fill="none"/>
+    <path class="o" d="M48 344H104V384Q104 397 91 397H61Q48 397 48 384Z" fill="#fde047"/>
+    <text class="m" x="76" y="379" text-anchor="middle" font-size="21" fill="#1a1030">{ }</text>
+
+    <!-- cat -->
+    <g class="cat">
+      <path class="o" d="M364 396C360 362 384 346 414 348C446 350 460 372 454 396Z" fill="#fb923c"/>
+      <path d="M418 351V362M431 354L428 365M442 361L437 370" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+      <path class="o" d="M362 372L360 350L374 358H390L404 350L402 374Q404 396 382 396T362 372Z" fill="#fb923c"/>
+      <path d="M368 377q4 4 8 0M388 377q4 4 8 0" fill="none" class="o t"/><path d="M379 383h6l-3 4z" fill="#1a1030"/>
+      <path class="o" d="M452 395Q436 402 416 394" fill="none" stroke="#1a1030"/>
+    </g>
+    <text class="m note" x="420" y="338" font-size="20" fill="#fff" stroke="#1a1030" stroke-width="4" paint-order="stroke">z Z</text>
+
+    <!-- name plate -->
+    <rect class="o" x="150" y="421" width="180" height="36" rx="12" fill="#1a1030"/>
+    <text class="m" x="240" y="446" text-anchor="middle" font-size="20" letter-spacing="3" fill="#22d3ee">SHADMAN<tspan class="cur" fill="#f472b6">_</tspan></text>
+  </g>
+
+  <!-- comic effects -->
+  <path class="o" d="M334 74H444Q458 74 458 88V118Q458 132 444 132H366L338 156L344 132H334Q320 132 320 118V88Q320 74 334 74Z" fill="#fff"/>
+  <text class="m" x="389" y="99" text-anchor="middle" font-size="15" fill="#7c3aed">Hello,</text><text class="m" x="389" y="119" text-anchor="middle" font-size="15" fill="#db2777">World!</text>
+  <g class="note"><path class="o t" d="M88 214V190L112 184V208" fill="none" stroke="#1a1030" style="stroke-width:10"/><path d="M88 214V190L112 184V208" fill="none" stroke="#fde047" stroke-width="5"/><circle class="o t" cx="83" cy="215" r="7" fill="#fde047"/><circle class="o t" cx="107" cy="209" r="7" fill="#fde047"/></g>
+  <g class="o t" fill="#fde047"><use href="#spark" class="tw" x="130" y="282"/><use href="#spark" class="tw d1" x="374" y="286"/></g>
+  <rect x="8" y="8" width="464" height="464" rx="38" fill="none" stroke="#1a1030" stroke-width="7"/>
+  <rect x="5" y="5" width="470" height="470" rx="41" fill="none" stroke="#a855f7" stroke-width="4"/>
+</svg>
